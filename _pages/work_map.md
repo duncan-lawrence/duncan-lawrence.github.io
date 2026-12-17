@@ -89,9 +89,11 @@ document.addEventListener("DOMContentLoaded", function () {
     { company: "Telluride Research Group", title: "Co-founder", years: "2012–2016", description: "Co-founded and led a data analysis and research firm.", baseLat: 40.01, baseLng: -105.27, lat: jitter(40.01), lng: jitter(-105.27) },
     { company: "US State Department", title: "Fulbright Scholar", years: "2013", description: "Led research on immigration attitudes.", baseLat: -33.45, baseLng: -70.66, lat: jitter(-33.45), lng: jitter(-70.66) },
     { company: "Rocky Mountain Institute", title: "Associate", years: "2013–2014", description: "Consulted and designed new programs.", baseLat: 40.01, baseLng: -105.27, lat: jitter(40.01), lng: jitter(-105.27) },
-    { company: "Stanford University", title: "Executive Director", years: "2014–2022, 2025–Present", description: "Co-founded and led the Immigration Policy Lab.", baseLat: 37.43, baseLng: -122.17, lat: jitter(37.43), lng: jitter(-122.17) },
+    { company: "Stanford University", title: "Executive Director", years: "2014–2022, 2025–2026", description: "Co-founded and led the Immigration Policy Lab.", baseLat: 37.43, baseLng: -122.17, lat: jitter(37.43), lng: jitter(-122.17) },
+    { company: "Stanford University", title: "Senior Advisor", years: "2026–Present", description: "Advise the Immigration Policy Lab part-time.", baseLat: 37.43, baseLng: -122.17, lat: jitter(37.43), lng: jitter(-122.17) },
     { company: "Welcome.us", title: "Consultant", years: "2022", description: "Guided data strategy.", baseLat: 45.52, baseLng: -122.68, lat: jitter(45.52), lng: jitter(-122.68) },
-    { company: "International Rescue Committee", title: "Senior Director of Innovation", years: "2023–2025", description: "Led innovation in US and Europe.", baseLat: 45.52, baseLng: -122.68, lat: jitter(45.52), lng: jitter(-122.68) }
+    { company: "International Rescue Committee", title: "Senior Director of Innovation", years: "2023–2025", description: "Led innovation in US and Europe.", baseLat: 45.52, baseLng: -122.68, lat: jitter(45.52), lng: jitter(-122.68) },
+    { company: "GiveWell", title: "Senior Program Officer", years: "2026–Present", description: "Help find and fund highly cost-effective programs.", baseLat: 45.52, baseLng: -122.68, lat: jitter(45.52), lng: jitter(-122.68) }
   ];
 
   // spread overlapping jobs apart

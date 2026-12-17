@@ -8,11 +8,11 @@ middle_name:
 last_name: Lawrence
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Executive Director of the Immigration Policy Lab at Stanford University. Research on immigration policy, refugee integration, and citizenship.
+  Senior Program Officer at GiveWell and Senior Advisor to the Immigration Policy Lab at Stanford University. Research on global development, immigration policy, refugee integration, and citizenship.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: immigration policy, refugee integration, citizenship, Stanford, political science, causal inference
+keywords: GiveWell, global development, immigration policy, refugee integration, citizenship, Stanford, political science, causal inference
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
