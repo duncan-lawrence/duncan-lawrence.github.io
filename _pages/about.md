@@ -39,4 +39,4 @@ and spent time in Argentina and Chile as a Fulbright fellow.
 
 I co-founded IPL in 2014 and built it into a team of 30+ researchers working across 10 countries. Along the way, we've partnered with the U.S. State Department, DHS, and agencies in the Netherlands, Switzerland, and Canada to turn research insights into real programs that help people.
 
-When I'm not thinking about immigration policy, you might find me on a trail somewhere, playing hockey, or hanging out with my dog.
+When I'm not thinking about social impact, data, counterfactuals, public health and policy, you might find me on a trail somewhere, playing hockey, or hanging out with my dog.
