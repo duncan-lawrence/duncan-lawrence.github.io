@@ -3,16 +3,14 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  Executive Director & Senior Research Scholar,
-  <a href="https://immigrationlab.org">Immigration Policy Lab</a>, Stanford University
+  Senior Program Officer, <a href="https://www.givewell.org">GiveWell</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Stanford, CA</p>
-    <p>dlawrenc@stanford.edu</p>
+    <p>Portland, OR</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -28,8 +26,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm the Executive Director and Senior Research Scholar at the [Immigration Policy Lab](https://immigrationlab.org) at Stanford University,
-where I lead a team using rigorous research to improve immigration and refugee policy.
+I'm a Senior Program Officer at [GiveWell](https://www.givewell.org), where I help find and fund
+the programs that do the most good per dollar.
+I also serve as a part-time Senior Advisor to the [Immigration Policy Lab](https://immigrationlab.org) at Stanford University,
+which I co-founded and led as Executive Director.
 
 My work sits at the intersection of research and social impact.
 I've co-authored studies published in _Science_, _PNAS_, and _Nature Human Behaviour_ that have shaped how governments place refugees,
